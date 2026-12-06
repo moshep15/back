@@ -14,15 +14,6 @@
     "sha256": "d75a9c53d691972a4c6ea74cf2d31c7a78e1552b25d95f6cf21a1cc936376eb1",
     "upstream_zip": "https://kodifitzwell.github.io/repo/plugin.video.pov/plugin.video.pov-6.12.04.zip"
   },
-  "umbrella_pin": {
-    "id": "plugin.video.umbrella",
-    "version": "6.8.04",
-    "filename": "plugin.video.umbrella-6.8.04.zip",
-    "zip": "https://github.com/MoranTheKing/Kodi-POV-IL/releases/download/addons-latest/official-plugin.video.umbrella-6.8.04.zip",
-    "size": 14261828,
-    "sha256": "f1a599721c53d6c35c180734d5d004461979833c7f8b397e69aa617892eb1da4",
-    "upstream_zip": "https://raw.githubusercontent.com/umbrellaplug/umbrellaplug.github.io/master/omega/zips/plugin.video.umbrella/plugin.video.umbrella-6.8.04.zip"
-  },
   "config": {
     "config_version": "2.0.12",
     "filename": "config-2.0.12.zip",
@@ -65,17 +56,6 @@
       "sha256": "a84c0451485866bd2b5c6e59b7d3a1ac1265362795897bac84b80cf4c3c7b890",
       "updated": "2026-11-19T12:24:08Z"
     },
-    "repository.709": {
-      "id": "repository.709",
-      "name": " The[COLOR FF0C5EB4][B]7o9[/B][/COLOR]Repo",
-      "version": "1.0.2",
-      "type": "repository",
-      "filename": "repository.709-1.0.2.zip",
-      "zip": "https://github.com/MoranTheKing/Kodi-POV-IL/releases/download/addons-latest/repository.709-1.0.2.zip",
-      "size": 707104,
-      "sha256": "b934678a5445b47137e05c602aa7a4773792156a0053ff1eaeaed3544d9ccd1d",
-      "updated": "2026-11-17T21:11:48Z"
-    },
     "repository.Fishenzon": {
       "id": "repository.Fishenzon",
       "name": "Fishenzon repo",
@@ -85,17 +65,6 @@
       "zip": "https://github.com/MoranTheKing/Kodi-POV-IL/releases/download/addons-latest/repository.Fishenzon-1.0.3.zip",
       "size": 19175,
       "sha256": "18a47fdc9cc7ef3b13f40d99e607a93ef4d57a46198e0d6c6091bd77c401e244",
-      "updated": "2026-11-17T21:11:48Z"
-    },
-    "repository.jurialmunkey": {
-      "id": "repository.jurialmunkey",
-      "name": "jurialmunkey Alpha Repository",
-      "version": "3.4",
-      "type": "repository",
-      "filename": "repository.jurialmunkey-3.4.zip",
-      "zip": "https://github.com/MoranTheKing/Kodi-POV-IL/releases/download/addons-latest/repository.jurialmunkey-3.4.zip",
-      "size": 7217,
-      "sha256": "88af3e286666e1a15e435cc5e3b7fe2dc8ca5455690e20693f46aba74207f31a",
       "updated": "2026-11-17T21:11:48Z"
     },
     "repository.kodifitzwell": {
@@ -118,17 +87,6 @@
       "zip": "https://github.com/MoranTheKing/Kodi-POV-IL/releases/download/addons-latest/repository.otaku-1.0.zip",
       "size": 453823,
       "sha256": "ae9ffdb5dc44ce540b75ddf0f40ef6bf9079c0b8cae61060152261b5e652262f",
-      "updated": "2026-11-17T21:11:48Z"
-    },
-    "script.fentastic.helper": {
-      "id": "script.fentastic.helper",
-      "name": "FENtastic Helper",
-      "version": "0.6.21",
-      "type": "module",
-      "filename": "script.fentastic.helper-0.6.21.zip",
-      "zip": "https://github.com/MoranTheKing/Kodi-POV-IL/releases/download/addons-latest/script.fentastic.helper-0.6.21.zip",
-      "size": 19192,
-      "sha256": "6b22dc143e7bcdf71a2022aa16817ce2df2941ad6a457dfc687f50c2cbbd3106",
       "updated": "2026-11-17T21:11:48Z"
     },
     "script.module.acctmgr": {
@@ -174,39 +132,6 @@
       "size": 4014964,
       "sha256": "c8cddc5032875e59b95431e930c6b9eb2abe6cf11a9be4f55a560fabec25f169",
       "updated": "2026-12-05T21:43:39Z"
-    },
-    "skin.estuary": {
-      "id": "skin.estuary",
-      "name": "Estuary (Kodi + Real Debrid Israel)",
-      "version": "4.0.10",
-      "type": "skin",
-      "filename": "skin.estuary-4.0.10.zip",
-      "zip": "https://github.com/MoranTheKing/Kodi-POV-IL/releases/download/addons-latest/skin.estuary-4.0.10.zip",
-      "size": 6696872,
-      "sha256": "bf73f2bcead3611a76c93107714b59c946df5e0eda18e19e042afa12093fff1b",
-      "updated": "2026-11-19T19:31:51Z"
-    },
-    "skin.fentastic": {
-      "id": "skin.fentastic",
-      "name": "FENtastic",
-      "version": "1.0.35",
-      "type": "skin",
-      "filename": "skin.fentastic-1.0.35.zip",
-      "zip": "https://github.com/MoranTheKing/Kodi-POV-IL/releases/download/addons-latest/skin.fentastic-1.0.35.zip",
-      "size": 20858003,
-      "sha256": "9f8704ea6796592a412f8697ed0074a151e6b867ea60ef87a622fcf07bae895c",
-      "updated": "2026-11-19T19:31:51Z"
-    },
-    "skin.povil.onyx": {
-      "id": "skin.povil.onyx",
-      "name": "Kodi POV IL - Onyx",
-      "version": "1.0.56",
-      "type": "skin",
-      "filename": "skin.povil.onyx-1.0.56.zip",
-      "zip": "https://github.com/MoranTheKing/Kodi-POV-IL/releases/download/addons-latest/skin.povil.onyx-1.0.56.zip",
-      "size": 3469896,
-      "sha256": "25fe52d6d1dbd9c3006cd3a575e3c71821b9a981c400ed14f44955d2931bd5d4",
-      "updated": "2026-12-06T04:39:31Z"
     }
   }
 }
