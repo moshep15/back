@@ -27,8 +27,8 @@
       "password_check_interval_minutes": 30,
       "msg_check_interval_hours": 1,
       "msg": "הודעה פרטית למאיר",
-      "counnumber": "1",
-      "message": "ברוך הבא! המנוי שלך פעיל.",
+      "counnumber": "2",
+      "message": "בדיקת מערכת",
       "message_id": "msg_1"
     },
     {
