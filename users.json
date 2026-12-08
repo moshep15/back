@@ -3,6 +3,7 @@
   "updated_at": "2026-12-08",
   "guradactive": true,
   "password_check_interval_minutes": 2,
+  "msg_check_interval_hours": 1,
   "users": [
     {
       "id": 1,
@@ -11,6 +12,9 @@
       "password": "admin1234",
       "active": true,
       "password_check_interval_minutes": 30,
+      "msg_check_interval_hours": 1,
+      "msg": "ברוך הבא! המנוי שלך פעיל.",
+      "counnumber": "1",
       "message": "ברוך הבא! המנוי שלך פעיל.",
       "message_id": "msg_1"
     },
@@ -21,6 +25,9 @@
       "password": "1234",
       "active": true,
       "password_check_interval_minutes": 30,
+      "msg_check_interval_hours": 1,
+      "msg": "הודעה פרטית למאיר",
+      "counnumber": "1",
       "message": "ברוך הבא! המנוי שלך פעיל.",
       "message_id": "msg_1"
     },
@@ -31,6 +38,9 @@
       "password": "1234",
       "active": true,
       "password_check_interval_minutes": 30,
+      "msg_check_interval_hours": 1,
+      "msg": "ברוך הבא! המנוי שלך פעיל.",
+      "counnumber": "1",
       "message": "ברוך הבא! המנוי שלך פעיל.",
       "message_id": "msg_1"
     },
@@ -41,6 +51,9 @@
       "password": "1234",
       "active": true,
       "password_check_interval_minutes": 30,
+      "msg_check_interval_hours": 1,
+      "msg": "ברוך הבא! המנוי שלך פעיל.",
+      "counnumber": "1",
       "message": "ברוך הבא! המנוי שלך פעיל.",
       "message_id": "msg_1"
     },
@@ -51,6 +64,9 @@
       "password": "1357",
       "active": true,
       "password_check_interval_minutes": 30,
+      "msg_check_interval_hours": 1,
+      "msg": "ברוך הבא! המנוי שלך פעיל.",
+      "counnumber": "1",
       "message": "ברוך הבא! המנוי שלך פעיל.",
       "message_id": "msg_1"
     },
@@ -61,6 +77,9 @@
       "password": "4321",
       "active": true,
       "password_check_interval_minutes": 30,
+      "msg_check_interval_hours": 1,
+      "msg": "ברוך הבא! המנוי שלך פעיל.",
+      "counnumber": "1",
       "message": "ברוך הבא! המנוי שלך פעיל.",
       "message_id": "msg_1"
     },
@@ -71,6 +90,9 @@
       "password": "8765",
       "active": true,
       "password_check_interval_minutes": 30,
+      "msg_check_interval_hours": 1,
+      "msg": "ברוך הבא! המנוי שלך פעיל.",
+      "counnumber": "1",
       "message": "ברוך הבא! המנוי שלך פעיל.",
       "message_id": "msg_1"
     }
