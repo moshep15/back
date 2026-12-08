@@ -6,6 +6,16 @@
     {
       "id": 1,
       "label": "דני כהן - סלון",
+      "username": "admin",
+      "password": "admin1234",
+      "active": true,
+      "password_check_interval_minutes": 30,
+      "message": "ברוך הבא! המנוי שלך פעיל.",
+      "message_id": "msg_1"
+    },
+    {
+      "id": 1,
+      "label": "דני כהן - סלון",
       "username": "dan",
       "password": "123456",
       "active": true,
