@@ -9,7 +9,7 @@
       "id": 1,
       "label": "מנהל",
       "username": "admin",
-      "password": "admin12345",
+      "password": "admin1234",
       "active": true,
       "password_check_interval_minutes": 30,
       "msg_check_interval_seconds": 3600,
