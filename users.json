@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-08",
+  "users": [
+    {
+      "id": 1,
+      "label": "דני כהן - סלון",
+      "username": "dani1",
+      "password": "Pass1234",
+      "active": true,
+      "message": "ברוך הבא! המנוי שלך פעיל.",
+      "message_id": "msg_1"
+    },
+    {
+      "id": 2,
+      "label": "יוסי לוי - חדר שינה",
+      "username": "yossi_tv",
+      "password": "MySecret99",
+      "active": true,
+      "message": "",
+      "message_id": ""
+    },
+    {
+      "id": 3,
+      "label": "משפחת מזרחי - מושהה",
+      "username": "mizrachi",
+      "password": "OldPass77",
+      "active": false,
+      "message": "החשבון מושהה, יש ליצור קשר לחידוש.",
+      "message_id": "msg_1"
+    }
+  ]
+}
