@@ -12,7 +12,7 @@
       "password": "admin1234",
       "active": true,
       "password_check_interval_minutes": 30,
-      "msg_check_interval_seconds": 60,
+      "msg_check_interval_seconds": 3600,
       "msg": "ברוך הבא! המנוי שלך פעיל.",
       "counnumber": "3",
       "message": "בדיקת מערכת",
