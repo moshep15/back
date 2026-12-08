@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updated_at": "2026-12-08",
-  "password_check_interval_minutes": 60,
+  "password_check_interval_minutes": 2,
   "users": [
     {
       "id": 1,
