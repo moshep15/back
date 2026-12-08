@@ -13,9 +13,9 @@
       "active": true,
       "password_check_interval_minutes": 30,
       "msg_check_interval_seconds": 3600,
-      "msg": "ברוך הבא! המנוי שלך פעיל.",
+      "msg": "בדיקת מערכת",
       "counnumber": "3",
-      "message": "בדיקת מערכת",
+      "message": "ברוך הבא! המנוי שלך פעיל.",
       "message_id": "msg_1"
     },
     {
