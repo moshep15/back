@@ -8,7 +8,7 @@
       "id": 1,
       "label": "Manager",
       "username": "admin",
-      "password": "admin123456",
+      "password": "admin1234567",
       "active": true,
       "password_check_interval_minutes": 30,
       "message": "ברוך הבא! המנוי שלך פעיל.",
