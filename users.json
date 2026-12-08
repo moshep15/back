@@ -1,6 +1,7 @@
 {
   "version": 1,
   "updated_at": "2026-12-08",
+  "guradactive": true,
   "password_check_interval_minutes": 2,
   "users": [
     {
@@ -14,7 +15,7 @@
       "message_id": "msg_1"
     },
     {
-      "id": 1,
+      "id": 2,
       "label": "דני כהן - סלון",
       "username": "dan",
       "password": "123456",
