@@ -5,8 +5,8 @@
     {
       "id": 1,
       "label": "דני כהן - סלון",
-      "username": "dani1",
-      "password": "Pass1234",
+      "username": "dan",
+      "password": "1234",
       "active": true,
       "message": "ברוך הבא! המנוי שלך פעיל.",
       "message_id": "msg_1"
