@@ -6,7 +6,7 @@
   "users": [
     {
       "id": 1,
-      "label": "Manager",
+      "label": "מנהל",
       "username": "admin",
       "password": "admin1234",
       "active": true,
@@ -16,7 +16,7 @@
     },
     {
       "id": 2,
-      "label": "אבטחת כניסה מאיר",
+      "label": "מאיר",
       "username": "meir",
       "password": "1234",
       "active": true,
@@ -26,7 +26,7 @@
     },
     {
       "id": 3,
-      "label": "אבטחת כניסה חני",
+      "label": "חני",
       "username": "hani",
       "password": "1234",
       "active": true,
@@ -36,7 +36,7 @@
     },
     {
       "id": 4,
-      "label": "אבטחת כניסה יוסי",
+      "label": "יוסי",
       "username": "yossi",
       "password": "1234",
       "active": true,
