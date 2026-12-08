@@ -5,7 +5,7 @@
   "users": [
     {
       "id": 1,
-      "label": "דני כהן - סלון",
+      "label": "Manager",
       "username": "admin",
       "password": "admin1234",
       "active": true,
