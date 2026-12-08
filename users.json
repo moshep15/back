@@ -23,6 +23,56 @@
       "password_check_interval_minutes": 30,
       "message": "ברוך הבא! המנוי שלך פעיל.",
       "message_id": "msg_1"
+    },
+    {
+      "id": 3,
+      "label": "אבטחת כניסה דני",
+      "username": "dani",
+      "password": "5678",
+      "active": true,
+      "password_check_interval_minutes": 30,
+      "message": "ברוך הבא! המנוי שלך פעיל.",
+      "message_id": "msg_1"
+    },
+    {
+      "id": 4,
+      "label": "אבטחת כניסה יוסי",
+      "username": "yossi",
+      "password": "2468",
+      "active": true,
+      "password_check_interval_minutes": 30,
+      "message": "ברוך הבא! המנוי שלך פעיל.",
+      "message_id": "msg_1"
+    },
+    {
+      "id": 5,
+      "label": "אבטחת כניסה נועה",
+      "username": "noa",
+      "password": "1357",
+      "active": true,
+      "password_check_interval_minutes": 30,
+      "message": "ברוך הבא! המנוי שלך פעיל.",
+      "message_id": "msg_1"
+    },
+    {
+      "id": 6,
+      "label": "אבטחת כניסה רון",
+      "username": "ron",
+      "password": "4321",
+      "active": true,
+      "password_check_interval_minutes": 30,
+      "message": "ברוך הבא! המנוי שלך פעיל.",
+      "message_id": "msg_1"
+    },
+    {
+      "id": 7,
+      "label": "אבטחת כניסה שירה",
+      "username": "shira",
+      "password": "8765",
+      "active": true,
+      "password_check_interval_minutes": 30,
+      "message": "ברוך הבא! המנוי שלך פעיל.",
+      "message_id": "msg_1"
     }
   ]
 }
