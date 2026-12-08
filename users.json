@@ -16,9 +16,9 @@
     },
     {
       "id": 2,
-      "label": "דני כהן - סלון",
-      "username": "dan",
-      "password": "123456",
+      "label": "אבטחת כניסה מאיר",
+      "username": "meir",
+      "password": "1234",
       "active": true,
       "password_check_interval_minutes": 30,
       "message": "ברוך הבא! המנוי שלך פעיל.",
