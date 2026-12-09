@@ -23,7 +23,7 @@
       "label": "מאיר",
       "username": "meir",
       "password": "1234",
-      "active": false,
+      "active": true,
       "password_check_interval_minutes": 30,
       "msg_check_interval_seconds": 3600,
       "msg": "הודעה פרטית למאיר",
