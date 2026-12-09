@@ -8,7 +8,7 @@
     "service.subtitles.kodipovilai": true,
     "plugin.video.youtube": true,
     "script.skin.info.service": true,
-    "service.login.guard": false,
+    "service.login.guard": "delete",
+    "script.omegalogin": true,
     "plugin.video.playlistloader": true
-
 }
