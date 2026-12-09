@@ -1,0 +1,100 @@
+{
+  "version": 2,
+  "updated_at": "2026-12-09",
+  "guradactive": true,
+  "password_check_interval_minutes": 2,
+  "msg_check_interval_seconds": 3600,
+  "users": [
+    {
+      "id": 1,
+      "label": "מנהל",
+      "username": "admin",
+      "password": "admin1234",
+      "active": true,
+      "password_check_interval_minutes": 30,
+      "msg_check_interval_seconds": 3600,
+      "msg": "בדיקת מערכת",
+      "counnumber": 0,
+      "message": "ברוך הבא {user}! המנוי שלך פעיל.",
+      "message_id": "msg_1"
+    },
+    {
+      "id": 2,
+      "label": "מאיר",
+      "username": "meir",
+      "password": "1234",
+      "active": true,
+      "password_check_interval_minutes": 30,
+      "msg_check_interval_seconds": 3600,
+      "msg": "הודעה פרטית למאיר",
+      "counnumber": 0,
+      "message": "ברוך הבא {user}! המנוי שלך פעיל.",
+      "message_id": "msg_1"
+    },
+    {
+      "id": 3,
+      "label": "חני",
+      "username": "hani",
+      "password": "1234",
+      "active": true,
+      "password_check_interval_minutes": 30,
+      "msg_check_interval_seconds": 3600,
+      "msg": "ברוך הבא {user}! המנוי שלך פעיל.",
+      "counnumber": 0,
+      "message": "ברוך הבא {user}! המנוי שלך פעיל.",
+      "message_id": "msg_1"
+    },
+    {
+      "id": 4,
+      "label": "יוסי",
+      "username": "yossi",
+      "password": "1234",
+      "active": true,
+      "password_check_interval_minutes": 30,
+      "msg_check_interval_seconds": 3600,
+      "msg": "ברוך הבא {user}! המנוי שלך פעיל.",
+      "counnumber": 0,
+      "message": "ברוך הבא {user}! המנוי שלך פעיל.",
+      "message_id": "msg_1"
+    },
+    {
+      "id": 5,
+      "label": "אבטחת כניסה נועה",
+      "username": "noa",
+      "password": "1357",
+      "active": true,
+      "password_check_interval_minutes": 30,
+      "msg_check_interval_seconds": 3600,
+      "msg": "ברוך הבא {user}! המנוי שלך פעיל.",
+      "counnumber": 0,
+      "message": "ברוך הבא {user}! המנוי שלך פעיל.",
+      "message_id": "msg_1"
+    },
+    {
+      "id": 6,
+      "label": "אבטחת כניסה רון",
+      "username": "ron",
+      "password": "4321",
+      "active": true,
+      "password_check_interval_minutes": 30,
+      "msg_check_interval_seconds": 3600,
+      "msg": "ברוך הבא {user}! המנוי שלך פעיל.",
+      "counnumber": 0,
+      "message": "ברוך הבא {user}! המנוי שלך פעיל.",
+      "message_id": "msg_1"
+    },
+    {
+      "id": 7,
+      "label": "אבטחת כניסה שירה",
+      "username": "shira",
+      "password": "8765",
+      "active": true,
+      "password_check_interval_minutes": 30,
+      "msg_check_interval_seconds": 3600,
+      "msg": "ברוך הבא {user}! המנוי שלך פעיל.",
+      "counnumber": 0,
+      "message": "ברוך הבא {user}! המנוי שלך פעיל.",
+      "message_id": "msg_1"
+    }
+  ]
+}
