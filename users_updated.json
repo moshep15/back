@@ -28,6 +28,7 @@
         "service.login.guard": "delete",
         "script.omegalogin": true,
         "plugin.program.kodipovilwizard": false,
+        "plugin.video.umbrella": "delete",
         "service.omega.notifications": false,
         "plugin.video.playlistloader": true
       },
@@ -58,6 +59,7 @@
         "service.login.guard": "delete",
         "script.omegalogin": true,
         "plugin.program.kodipovilwizard": true,
+        "plugin.video.umbrella": "delete",
         "service.omega.notifications": true,
         "plugin.video.playlistloader": true
       },
@@ -88,6 +90,7 @@
         "service.login.guard": "delete",
         "script.omegalogin": true,
         "plugin.program.kodipovilwizard": true,
+        "plugin.video.umbrella": "delete",
         "service.omega.notifications": true,
         "plugin.video.playlistloader": true
       },
@@ -118,6 +121,7 @@
         "service.login.guard": "delete",
         "script.omegalogin": false,
         "plugin.program.kodipovilwizard": false,
+        "plugin.video.umbrella": "delete",
         "service.omega.notifications": true,
         "plugin.video.playlistloader": true
       },
@@ -148,6 +152,7 @@
         "service.login.guard": "delete",
         "script.omegalogin": true,
         "plugin.program.kodipovilwizard": true,
+        "plugin.video.umbrella": "delete",
         "service.omega.notifications": true,
         "plugin.video.playlistloader": true
       },
@@ -178,6 +183,7 @@
         "service.login.guard": "delete",
         "script.omegalogin": false,
         "plugin.program.kodipovilwizard": true,
+        "plugin.video.umbrella": "delete",
         "service.omega.notifications": true,
         "plugin.video.playlistloader": true
       },
@@ -208,6 +214,7 @@
         "service.login.guard": "delete",
         "script.omegalogin": true,
         "plugin.program.kodipovilwizard": false,
+        "plugin.video.umbrella": "delete",
         "service.omega.notifications": true,
         "plugin.video.playlistloader": true
       },
