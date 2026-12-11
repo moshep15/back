@@ -21,7 +21,7 @@
         "script.subterra": true,
         "script.auto.subtitles": true,
         "service.github.notifier": true,
-        "service.moshesync": false,
+        "service.moshesync": true,
         "service.subtitles.kodipovilai": true,
         "plugin.video.youtube": true,
         "script.skin.info.service": true,
@@ -55,7 +55,7 @@
         "plugin.video.youtube": true,
         "script.skin.info.service": true,
         "service.login.guard": "delete",
-        "script.omegalogin": false,
+        "script.omegalogin": true,
         "plugin.program.kodipovilwizard": true,
         "plugin.video.playlistloader": true
       },
@@ -84,7 +84,7 @@
         "plugin.video.youtube": true,
         "script.skin.info.service": true,
         "service.login.guard": "delete",
-        "script.omegalogin": false,
+        "script.omegalogin": true,
         "plugin.program.kodipovilwizard": true,
         "plugin.video.playlistloader": true
       },
