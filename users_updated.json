@@ -128,9 +128,9 @@
     },
     {
       "id": 5,
-      "label": "אבטחת כניסה נועה",
-      "username": "noa",
-      "password": "1357",
+      "label": "אבטחת כניסה שמעון",
+      "username": "shimon",
+      "password": "1234",
       "active": true,
       "password_check_interval_minutes": 30,
       "msg_check_interval_seconds": 3600,
