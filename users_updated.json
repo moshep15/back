@@ -30,6 +30,7 @@
         "plugin.program.kodipovilwizard": false,
         "plugin.video.umbrella": "delete",
         "service.omega.notifications": false,
+        "plugin.video.telemedia": true,
         "plugin.video.playlistloader": true
       },
       "msg": "בדיקת מערכת",
@@ -61,6 +62,7 @@
         "plugin.program.kodipovilwizard": true,
         "plugin.video.umbrella": "delete",
         "service.omega.notifications": true,
+        "plugin.video.telemedia": true,
         "plugin.video.playlistloader": true
       },
       "msg": "הודעה פרטית למאיר",
@@ -92,6 +94,7 @@
         "plugin.program.kodipovilwizard": true,
         "plugin.video.umbrella": "delete",
         "service.omega.notifications": true,
+        "plugin.video.telemedia": true,
         "plugin.video.playlistloader": true
       },
       "msg": "ברוך הבא {user}! המנוי שלך פעיל.",
@@ -123,6 +126,7 @@
         "plugin.program.kodipovilwizard": false,
         "plugin.video.umbrella": "delete",
         "service.omega.notifications": true,
+        "plugin.video.telemedia": true,
         "plugin.video.playlistloader": true
       },
       "msg": "ברוך הבא {user}! המנוי שלך פעיל.",
@@ -154,6 +158,7 @@
         "plugin.program.kodipovilwizard": true,
         "plugin.video.umbrella": "delete",
         "service.omega.notifications": true,
+        "plugin.video.telemedia": true,
         "plugin.video.playlistloader": true
       },
       "msg": "ברוך הבא {user}! המנוי שלך פעיל.",
@@ -185,6 +190,7 @@
         "plugin.program.kodipovilwizard": true,
         "plugin.video.umbrella": "delete",
         "service.omega.notifications": true,
+        "plugin.video.telemedia": true,
         "plugin.video.playlistloader": true
       },
       "msg": "ברוך הבא {user}! המנוי שלך פעיל.",
@@ -216,6 +222,7 @@
         "plugin.program.kodipovilwizard": false,
         "plugin.video.umbrella": "delete",
         "service.omega.notifications": true,
+        "plugin.video.telemedia": true,
         "plugin.video.playlistloader": true
       },
       "msg": "ברוך הבא {user}! המנוי שלך פעיל.",
