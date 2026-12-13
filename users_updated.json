@@ -64,7 +64,7 @@
         "plugin.video.umbrella": "delete",
         "service.omega.notifications": true,
         "plugin.video.telemedia": true,
-        "plugin.video.playlistloader": true
+        "plugin.video.playlistloader": true,
         "service.subtitles.kodipovilai": true,
         "plugin.video.archon": true,
         "service.subtitles.All_Subs": true
@@ -234,6 +234,7 @@
         "plugin.video.umbrella": "delete",
         "service.omega.notifications": true,
         "plugin.video.telemedia": true,
+        "plugin.video.playlistloader": true,
         "service.subtitles.kodipovilai": true,
         "service.subtitles.All_Subs": true,
         "plugin.video.archon": true,
