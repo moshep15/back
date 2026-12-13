@@ -33,6 +33,7 @@
         "plugin.video.playlistloader": true,
         "service.subtitles.kodipovilai": true,
         "plugin.video.archon": true,
+        "script.module.lokisdk": true,
         "service.subtitles.All_Subs": true
       },
       "msg": "בדיקת מערכת",
@@ -67,6 +68,7 @@
         "plugin.video.playlistloader": true,
         "service.subtitles.kodipovilai": true,
         "plugin.video.archon": true,
+        "script.module.lokisdk": true,
         "service.subtitles.All_Subs": true
       },
       "msg": "הודעה פרטית למאיר",
@@ -101,6 +103,7 @@
         "plugin.video.playlistloader": true,
         "service.subtitles.kodipovilai": true,
         "plugin.video.archon": true,
+        "script.module.lokisdk": true,
         "service.subtitles.All_Subs": true
       },
       "msg": "ברוך הבא {user}! המנוי שלך פעיל.",
@@ -135,6 +138,7 @@
         "plugin.video.playlistloader": true,
         "service.subtitles.kodipovilai": true,
         "plugin.video.archon": true,
+        "script.module.lokisdk": true,
         "service.subtitles.All_Subs": true
       },
       "msg": "ברוך הבא {user}! המנוי שלך פעיל.",
@@ -169,6 +173,7 @@
         "service.subtitles.kodipovilai": true,
         "service.subtitles.All_Subs": true,
         "plugin.video.archon": true,
+        "script.module.lokisdk": true,
         "plugin.video.playlistloader": true
       },
       "msg": "ברוך הבא {user}! המנוי שלך פעיל.",
@@ -203,6 +208,7 @@
         "plugin.video.playlistloader": true,
         "service.subtitles.kodipovilai": true,
         "plugin.video.archon": true,
+        "script.module.lokisdk": true,
         "service.subtitles.All_Subs": true
       },
       "msg": "ברוך הבא {user}! המנוי שלך פעיל.",
@@ -238,6 +244,7 @@
         "service.subtitles.kodipovilai": true,
         "service.subtitles.All_Subs": true,
         "plugin.video.archon": true,
+        "script.module.lokisdk": true,
         "plugin.video.playlistloader": true
       },
       "msg": "ברוך הבא {user}! המנוי שלך פעיל.",
