@@ -34,7 +34,7 @@
         "service.subtitles.kodipovilai": true,
         "plugin.video.archon": true,
         "script.module.lokisdk": true,
-        "service.subtitles.All_Subs": true
+        "service.subtitles.All_Subs": false
       },
       "msg": "בדיקת מערכת",
       "counnumber": 0,
@@ -69,7 +69,7 @@
         "service.subtitles.kodipovilai": true,
         "plugin.video.archon": true,
         "script.module.lokisdk": true,
-        "service.subtitles.All_Subs": true
+        "service.subtitles.All_Subs": false
       },
       "msg": "הודעה פרטית למאיר",
       "counnumber": 0,
@@ -104,7 +104,7 @@
         "service.subtitles.kodipovilai": true,
         "plugin.video.archon": true,
         "script.module.lokisdk": true,
-        "service.subtitles.All_Subs": true
+        "service.subtitles.All_Subs": false
       },
       "msg": "ברוך הבא {user}! המנוי שלך פעיל.",
       "counnumber": 0,
@@ -139,7 +139,7 @@
         "service.subtitles.kodipovilai": true,
         "plugin.video.archon": true,
         "script.module.lokisdk": true,
-        "service.subtitles.All_Subs": true
+        "service.subtitles.All_Subs": false
       },
       "msg": "ברוך הבא {user}! המנוי שלך פעיל.",
       "counnumber": 0,
@@ -171,7 +171,7 @@
         "service.omega.notifications": true,
         "plugin.video.telemedia": true,
         "service.subtitles.kodipovilai": true,
-        "service.subtitles.All_Subs": true,
+        "service.subtitles.All_Subs": false,
         "plugin.video.archon": true,
         "script.module.lokisdk": true,
         "plugin.video.playlistloader": true
@@ -209,7 +209,7 @@
         "service.subtitles.kodipovilai": true,
         "plugin.video.archon": true,
         "script.module.lokisdk": true,
-        "service.subtitles.All_Subs": true
+        "service.subtitles.All_Subs": false
       },
       "msg": "ברוך הבא {user}! המנוי שלך פעיל.",
       "counnumber": 0,
@@ -242,7 +242,7 @@
         "plugin.video.telemedia": true,
         "plugin.video.playlistloader": true,
         "service.subtitles.kodipovilai": true,
-        "service.subtitles.All_Subs": true,
+        "service.subtitles.All_Subs": false,
         "plugin.video.archon": true,
         "script.module.lokisdk": true,
         "plugin.video.playlistloader": true
