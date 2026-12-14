@@ -1,5 +1,6 @@
 {
   "release_groups": [
+    ["playWEB"],
     ["rarbg"],
     ["flux"],
     ["cakes"],
