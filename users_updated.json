@@ -19,7 +19,7 @@
         "script.skin.helper.colorpicker.bg": true,
         "service.subtitles.wizdom": "delete",
         "script.subterra": true,
-        "script.auto.subtitles": false,
+        "script.auto.subtitles": true,
         "service.github.notifier": true,
         "service.moshesync": false,
         "plugin.video.youtube": true,
