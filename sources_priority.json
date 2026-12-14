@@ -1,0 +1,12 @@
+{
+  "cached_only": true,
+  "debrid_order": [
+    "realdebrid",
+    "torbox"
+  ],
+  "release_groups": [
+    "CAKES",
+    "EDITH",
+    ["MAGUSTA", "MEGUSTA"]
+  ]
+}
