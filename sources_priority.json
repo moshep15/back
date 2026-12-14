@@ -32,21 +32,5 @@
       "realdebrid",
       "torbox"
     ]
-  },
-  "release_groups": [
-    ["rawr"],
-    ["playWEB"],
-    ["grace"],
-    ["bone"],
-    ["cakes"],
-    ["rarbg"],
-    ["flux"],
-    ["JFF"],
-    ["YTS"]
-  ],
-  "debrid_order": [
-    "realdebrid",
-    "torbox"
-  ],
-  "cached_only": false
+  }
 }
