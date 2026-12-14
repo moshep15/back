@@ -1,15 +1,10 @@
 {
   "movies": {
     "release_groups": [
-      ["rawr"],
-      ["playWEB"],
-      ["grace"],
-      ["bone"],
-      ["cakes"],
       ["rarbg"],
-      ["flux"],
-      ["JFF"],
-      ["YTS"]
+      ["EDITH"],
+      ["YTS"],
+      ["playWEB"]
     ],
     "debrid_order": [
       "realdebrid",
