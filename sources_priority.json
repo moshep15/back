@@ -1,5 +1,6 @@
 {
   "release_groups": [
+    ["frqc"],
     ["flux"],
     ["cakes"],
     ["edith"],
