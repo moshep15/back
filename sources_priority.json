@@ -1,9 +1,9 @@
 {
   "release_groups": [
     ["rawr"],
-    ["bone"],
     ["playWEB"],
     ["grace"],
+    ["bone"],
     ["cakes"],
     ["rarbg"],
     ["flux"],
