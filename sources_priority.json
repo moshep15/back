@@ -1,11 +1,12 @@
 {
   "release_groups": [
-    ["playWEB"],
-    ["rarbg"],
-    ["flux"],
+    ["magusta", "megusta"]
     ["cakes"],
     ["edith"],
-    ["magusta", "megusta"]
+    ["playWEB"],
+    ["rarbg"],
+    ["flux"],    
+    ["JFF"]
   ],
   "debrid_order": [
     "realdebrid",
