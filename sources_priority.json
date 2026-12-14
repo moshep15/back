@@ -1,7 +1,7 @@
 {
   "release_groups": [
-    ["bone"],
     ["rawr"],
+    ["bone"],
     ["playWEB"],
     ["grace"],
     ["elite"],
