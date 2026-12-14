@@ -1,12 +1,13 @@
 {
-  "cached_only": true,
+  "release_groups": [
+    ["flux"],
+    ["cakes"],
+    ["edith"],
+    ["magusta", "megusta"]
+  ],
   "debrid_order": [
     "realdebrid",
     "torbox"
   ],
-  "release_groups": [
-    "CAKES",
-    "EDITH",
-    ["MAGUSTA", "MEGUSTA"]
-  ]
+  "cached_only": true
 }
