@@ -1,10 +1,10 @@
 {
   "release_groups": [
     ["rawr"],
+    ["playWEB"],
     ["magusta"],
     ["cakes"],
     ["edith"],
-    ["playWEB"],
     ["rarbg"],
     ["flux"],
     ["JFF"],
