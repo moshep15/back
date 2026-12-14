@@ -1,5 +1,6 @@
 {
   "release_groups": [
+    ["bone"]
     ["rawr"],
     ["playWEB"],
     ["grace"],
