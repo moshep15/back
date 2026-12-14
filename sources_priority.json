@@ -13,6 +13,7 @@
   },
   "episodes": {
     "release_groups": [
+      ["rarbg"],
       ["rawr"],
       ["playWEB"],
       ["grace"],
