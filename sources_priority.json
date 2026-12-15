@@ -4,7 +4,8 @@
       ["playWEB"],
       ["rarbg"],
       ["EDITH"],
-      ["YTS"]
+      ["YTS"],
+      ["PSA"]
     ],
     "debrid_order": [
       "realdebrid",
