@@ -1,10 +1,10 @@
 {
   "movies": {
     "release_groups": [
+      ["playWEB"],
       ["rarbg"],
       ["EDITH"],
-      ["YTS"],
-      ["playWEB"]
+      ["YTS"]
     ],
     "debrid_order": [
       "realdebrid",
