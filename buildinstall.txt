@@ -4,9 +4,9 @@ zip="https://raw.githubusercontent.com/moshep15/back/refs/heads/master/plugin.pr
 
 name="Kodi POV IL - FENtastic"
 version="0.1.179"
-url="https://www.dropbox.com/scl/fi/590sjws37xwh5htmwji89/Kodi21New.zip?rlkey=7j6awkn6rrlzc5uce5cjgc2rz&st=p1i7crto&dl=1"
+url="https://www.dropbox.com/scl/fi/67stbfbguot5moiasvf0y/Kodi21New.zip?rlkey=rwlt1jbm2piypg5ogo6cka3qp&st=azgqz5ib&dl=1"
 minor="https://"
-gui="https://www.dropbox.com/scl/fi/volangu1bw80ryz4wuekn/update.zip?rlkey=d11l1p7we84rwbgovd2jhroik&st=i397gism&dl=1"
+gui=""
 kodi="21.0"
 theme="http://"
 icon="https://github.com/MoranTheKing/Kodi-POV-IL/raw/main/wizard/assets/build_menu_screenshots/pov_il_square.png"
