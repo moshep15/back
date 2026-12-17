@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/5gold_bec1c04eaf.webp?updated_at=2023-05-30T10:29:39.437Zg" group-title="tv", 5Gold (1080p)
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/5gold_bec1c04eaf.webp?updated_at=2023-05-30T10:29:39.437Z" group-title="tv", 5Gold (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/5live_97f8c0018a.webp?updated_at=2023-05-30T10:29:39.434Z" group-title="tv", 5Live (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8
@@ -13,12 +13,6 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/pl
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/5stars_6b0263f28f.webp?updated_at=2023-05-30T10:29:39.436Z" group-title="tv", 5Stars (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/5gold_bec1c04eaf.webp?updated_at=2023-05-30T10:29:39.437Zg" group-title="tv", 5Gold (1080p)
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/5live_97f8c0018a.webp?updated_at=2023-05-30T10:29:39.434Z" group-title="tv", 5Live (1080p)
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/54k_1d9f93e0ea.webp?updated_at=2023-05-30T10:29:39.433Z" group-title="tv", 5Max (1080p)
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/one_1_aa2bf2fd61.webp?updated_at=2023-05-30T10:29:39.432Z" group-title="tv", One 2 (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/one2/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/one_1_aa2bf2fd61.webp?updated_at=2023-05-30T10:29:39.432Z" group-title="tv", One (Israel) (1080p)
@@ -31,7 +25,7 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/oneedge/live.livx/playlist.
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/hop_pele/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/yoyo_249908f078.webp" group-title="tv", יויו
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/yoyo/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/movies_action_a5e6590270.webp?updated_at=2023-05-30T10:29:39.130Z" group-title="tv", סרטי ערוץ הכוכבים
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/10stars_8539991726.png" group-title="tv", סרטי ערוץ הכוכבים
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/movies_drama_a61206165b.webp?updated_at=2023-05-30T10:29:39.147Z" group-title="tv", ערוץ הסרטים הטובים
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
@@ -39,22 +33,20 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlis
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/drama_dd8e1de178.webp?updated_at=2023-05-30T10:29:39.423Z" group-title="tv", ערוץ סדרות דרמה
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/daily_drama/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", econemy channel
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", ערוץ הלכלה
 https://r.il.cdn-redge.media/livehls/oil/calcala-live/live/channel10/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/fomo_82fbe10aa1.webp?updated_at=2023-05-31T06:06:50.596Z" group-title="tv", ערוץ הסדרות הספרדיות channel
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/fomo/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/foody_161feaa603.png?updated_at=2025-06-29T08:57:43.546Z" group-title="tv", ערוץ האוכל channel
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/foody/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/musica_4139540d2d.webp?updated_at=2023-05-30T10:29:39.429Z" group-title="tv", musicil channel
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/musica_4139540d2d.webp?updated_at=2023-05-30T10:29:39.429Z" group-title="tv", ערוץ המוזיקה הישראלי
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/music_il/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/vamos_0aa4ea3096.webp?updated_at=2023-05-31T06:06:50.332Z" group-title="tv", vamos channel
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/vamos_0aa4ea3096.webp?updated_at=2023-05-31T06:06:50.332Z" group-title="tv", ערוץ סדרות ספרדיות
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/vamos/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/viva_ist_964c2b1ee7.png?updated_at=2024-04-02T10:31:51.634Z" group-title="tv", viva instanbul channel
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/viva_ist_964c2b1ee7.png?updated_at=2024-04-02T10:31:51.634Z" group-title="tv", ערוץ ויוה אינסנבול
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva_plus/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/viva_tel_af50a0efc4.png?updated_at=2024-04-02T10:31:51.645Z" group-title="tv", Viva Telenovelas channel
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/viva_tel_af50a0efc4.png?updated_at=2024-04-02T10:31:51.645Z" group-title="tv", ערוץ ויוה טלנובלה
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva/live.livx/playlist.m3u8
-
 #EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/baby_39ff73785b.webp?updated_at=2023-05-30T10:29:39.431Z" group-title="tv", ערוץ בייבי
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 #EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/logi_3469b42221.webp?updated_at=2023-05-31T06:06:50.315Z" group-title="tv", ערוץ לוגי
@@ -73,35 +65,25 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/freetv_fomo/live.livx/playl
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/hot_pele/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/yalduti_9d30f6ffc9.webp?updated_at=2023-05-31T06:06:50.579Z" group-title="tv", ערוץ ילדותי
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", ערוץ ילדותי שירים
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/shirei_yalduti_6ff0190024.webp?updated_at=2023-05-31T06:06:50.467Z" group-title="tv", ערוץ ילדותי שירים
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti_songs/live.livx/playlist.m3u8
-
-EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", Daily Drama Channel
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/drama_dd8e1de178.webp?updated_at=2023-05-30T10:29:39.423Z group-title="tv", ערוץ הדרמה
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/drama/live.livx/playlist.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", Beautyz
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/beautyz_a7be3568dc.webp?updated_at=2026-01-14T14:12:26.031Z" group-title="tv", ערוץ היופי
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/beautytv/live.livx/playlist.m3u8
-#
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", Foody (1080p)
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/foody_161feaa603.png?updated_at=2025-06-29T08:57:43.546Z" group-title="tv", ערוץ האוכל 1080p
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/foody/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", FreeTV Movies 10 Stars
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/10stars_8539991726.png" group-title="tv", ערוץ סרטי כוכבים
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10_stars/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", FreeTV Movies Feel Good
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", ערוץ הסרטים הטובים
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", Karaoke Channel
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/karaoke/live.livx/playlist.m3u8
-
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", Vamos
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTixpCc9zmVOxwIpmIv-J84Avu4Y6ZlX8Nk6TVtf9x1uQ&s=10" group-title="tv", Vamos
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/vamos/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", Viva Istanbul (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/vivatv_istanbul/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", Viva Telenovelas (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/vivatv_telenovelas/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", Yoyo
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/yoyo_249908f078.webp?updated_at=2023-05-31T06:06:50.458Z" group-title="tv", Yoyo
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/yoyo/live.livx/playlist.m3u8
