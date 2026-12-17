@@ -56,6 +56,8 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/junior/live.livx/playlist.m
 #EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/fomo_82fbe10aa1.webp?updated_at=2023-05-31T06:06:50.596Z" group-title="tv", ערוץ FOMO
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/fomo/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/pele_31fffb22ed.webp?updated_at=2023-05-30T10:29:39.432Z" group-title="tv", ערוץ פלא
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/hop_pele/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/pele_31fffb22ed.webp?updated_at=2023-05-30T10:29:39.432Z" group-title="tv", ערוץ פלא
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/hot_pele/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/yalduti_9d30f6ffc9.webp?updated_at=2023-05-31T06:06:50.579Z" group-title="tv", ערוץ ילדותי
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti/live.livx/playlist.m3u8
