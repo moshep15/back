@@ -21,10 +21,6 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/one/live.livx/playlist.m3u8
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_doco/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/edge_06973a878a.webp?updated_at=2023-05-30T10:29:39.471Z" group-title="tv", One Edge (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_edge/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/pele_31fffb22ed.webp" group-title="tv", פלא
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/hop_pele/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/yoyo_249908f078.webp" group-title="tv", יויו
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/yoyo/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://antifriz.tv/storage/images/channel_logos/eea82b9c9355872e3b5d457aee38184c.png" group-title="tv", סרטי ערוץ הכוכבים
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://antifriz.tv/storage/images/channel_logos/a120d1faf7d9b1335944a248a25844bf.png" group-title="tv", ערוץ הסרטים הטובים
@@ -65,6 +61,8 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/hot_pele/live.livx/playlist
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/shirei_yalduti_6ff0190024.webp?updated_at=2023-05-31T06:06:50.467Z" group-title="tv", ערוץ ילדותי שירים
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti_songs/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/yoyo_249908f078.webp" group-title="tv", יויו
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/yoyo/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/drama_dd8e1de178.webp?updated_at=2023-05-30T10:29:39.423Z group-title="tv", ערוץ הדרמה
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/drama/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/beautyz_a7be3568dc.webp?updated_at=2026-01-14T14:12:26.031Z" group-title="tv", ערוץ היופי
