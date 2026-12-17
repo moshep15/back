@@ -25,6 +25,11 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_edge/live.livx/playlist
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://antifriz.tv/storage/images/channel_logos/a120d1faf7d9b1335944a248a25844bf.png" group-title="tv", ערוץ הסרטים הטובים
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/movies_action_a5e6590270.webp" group-title="tv", ערוץ הסרטים אקשן
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_action/live.livx/playlist.m3u8
+
+
+
 #EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/beautyz_a7be3568dc.webp?updated_at=2026-01-14T14:12:26.031Z" group-title="tv", ערוץ היופי
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/drama_dd8e1de178.webp?updated_at=2023-05-30T10:29:39.423Z" group-title="tv", ערוץ סדרות דרמה
