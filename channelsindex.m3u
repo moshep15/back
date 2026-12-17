@@ -33,6 +33,10 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_comedy/live.liv
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_drama/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/movies_drama_a61206165b.webp" group-title="tv", ערוץ הסקטים משפחה
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_family/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/movies_horror_c9da326579.webp" group-title="tv", ערוץ הסקטים משפחה
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_horror/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/movie_romance_ad8b023d3f.webp" group-title="tv", ערוץ סרטים רומנטיקה
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_romance/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/beautyz_a7be3568dc.webp?updated_at=2026-01-14T14:12:26.031Z" group-title="tv", ערוץ היופי
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
