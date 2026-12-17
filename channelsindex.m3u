@@ -1,39 +1,39 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", 5Gold (1080p)
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/5gold_bec1c04eaf.webp?updated_at=2023-05-30T10:29:39.437Zg" group-title="tv", 5Gold (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", 5Live (1080p)
+#EXTINF:-1 tvg-logo="ttps://cms.freetv.tv/uploads/5live_97f8c0018a.webp?updated_at=2023-05-30T10:29:39.434Z" group-title="tv", 5Live (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", 5Max (1080p)
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/54k_1d9f93e0ea.webp?updated_at=2023-05-30T10:29:39.433Z" group-title="tv", 5Max (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", 5Plus (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", 5Sport 4K (1080p)
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/5_1_3847b36ad1.webp?updated_at=2023-05-30T10:58:18.847Z" group-title="tv", 5Sport 4K (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", 5Sport
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/5_1_3847b36ad1.webp?updated_at=2023-05-30T10:58:18.847Z" group-title="tv", 5Sport
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", 5Stars (1080p)
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/5stars_6b0263f28f.webp?updated_at=2023-05-30T10:29:39.436Z" group-title="tv", 5Stars (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", 5Gold (1080p)
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/5gold_bec1c04eaf.webp?updated_at=2023-05-30T10:29:39.437Zg" group-title="tv", 5Gold (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", 5Live (1080p)
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/5live_97f8c0018a.webp?updated_at=2023-05-30T10:29:39.434Z" group-title="tv", 5Live (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", 5Max (1080p)
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/54k_1d9f93e0ea.webp?updated_at=2023-05-30T10:29:39.433Z" group-title="tv", 5Max (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", One 2 (1080p)
+#EXTINF:-1 tvg-logo="hhttps://cms.freetv.tv/uploads/one_1_aa2bf2fd61.webp?updated_at=2023-05-30T10:29:39.432Z" group-title="tv", One 2 (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/one2/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", One (Israel) (1080p)
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/one_1_aa2bf2fd61.webp?updated_at=2023-05-30T10:29:39.432Z" group-title="tv", One (Israel) (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/one/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", One Doco (1080p)
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/one_doco_aa5e12fe5e.webp?updated_at=2023-05-31T06:06:50.501Z" group-title="tv", One Doco (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/onedoco/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", One Edge (1080p)
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/edge_06973a878a.webp?updated_at=2023-05-30T10:29:39.471Z" group-title="tv", One Edge (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/oneedge/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/pele_31fffb22ed.webp" group-title="tv", פלא
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/hop_pele/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/yoyo_249908f078.webp" group-title="tv", יויו
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/yoyo/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", stars movies
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/movies_action_a5e6590270.webp?updated_at=2023-05-30T10:29:39.130Z" group-title="tv", stars movies
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", good movies
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/movies_drama_a61206165b.webp?updated_at=2023-05-30T10:29:39.147Z" group-title="tv", good movies
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", ערוץ היופי
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
@@ -43,19 +43,19 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/kids_channel/live.livx/play
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/a_plus/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="BabyFirst.us@US" tvg-logo="https://i.imgur.com/WxLHBwu.png" group-title="Kids",BabyFirst (720p)
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", drama shows
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/drama_dd8e1de178.webp?updated_at=2023-05-30T10:29:39.423Z" group-title="tv", drama shows
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/daily_drama/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", econemy channel
 https://r.il.cdn-redge.media/livehls/oil/calcala-live/live/channel10/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", FOMO channel
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/fomo_82fbe10aa1.webp?updated_at=2023-05-31T06:06:50.596Z" group-title="tv", FOMO channel
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/fomo/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", foody channel
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/foody_161feaa603.png?updated_at=2025-06-29T08:57:43.546Z" group-title="tv", foody channel
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/foody/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", logi channel
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/logi_3469b42221.webp?updated_at=2023-05-31T06:06:50.315Z" group-title="tv", logi channel
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/logi/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", musicil channel
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/music_il/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", vamos channel
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/vamos_0aa4ea3096.webp?updated_at=2023-05-31T06:06:50.332Z" group-title="tv", vamos channel
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/vamos/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/CNN.png" group-title="tv", viva instanbul channel
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva_plus/live.livx/playlist.m3u8
