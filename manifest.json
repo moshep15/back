@@ -1,52 +1,45 @@
 {
-  "manifest_version": "2026.12.22.18",
-  "keep_files": [
-    "userdata/sources.xml",
-    "userdata/favourites.xml"
-  ],
-  "skip_pycache_on_extract": true,
-  "wipe_thumbnails_on_install": true,
+  "manifest_version": "2026.12.22.16",
+  "remote_manifest_url": "https://raw.githubusercontent.com/moshep15/back/refs/heads/master/manifest.json",
   "builds": [
     {
       "id": "main_build",
-      "name": "בילד ראשי",
-      "version": "2026.12.22.18",
-      "targets": {
-        "21": {
-          "kodi_min": "21.0",
-          "kodi_max": "21.99",
-          "zip_url": "https://www.dropbox.com/scl/fi/ux0gw75ewvyzhnu5g7p1x/Kodi21New.zip?rlkey=dkt3wnf7t7h5yp4h8ayxayrui&st=l4oqz35x&dl=1",
-          "mirrors": []
-        }
-      },
+      "name": "Omega Main Build",
+      "version": "2026.12.22.16",
+      "url": "https://www.dropbox.com/scl/fi/ux0gw75ewvyzhnu5g7p1x/Kodi21New.zip?rlkey=dkt3wnf7t7h5yp4h8ayxayrui&st=l4oqz35x&dl=1",
+      "target": "special://home/",
+      "kodi_major": 21,
       "skin": {
         "skin_id": "skin.fentastic",
         "version": "1.0.0",
+        "url": "",
         "switch_to_skin": true
       },
-      "addons": [
-        {
-          "addon_id": "plugin.video.example1",
-          "version": "1.0.0",
-          "targets": {
-            "21": {
-              "zip_url": "https://www.dropbox.com/scl/fi/EXAMPLE1/plugin.video.example1.zip?rlkey=EXAMPLE&dl=1",
-              "mirrors": []
-            }
-          }
-        },
-        {
-          "addon_id": "script.example2",
-          "version": "2.3.0",
-          "targets": {
-            "21": {
-              "zip_url": "https://www.dropbox.com/scl/fi/EXAMPLE2/script.example2.zip?rlkey=EXAMPLE&dl=1",
-              "mirrors": []
-            }
-          }
-        }
-      ]
+      "addons": []
     }
   ],
-  "messages": []
+  "addons": [],
+  "skin": {
+    "skin_id": "skin.fentastic",
+    "version": "1.0.0",
+    "url": "",
+    "switch_to_skin": true
+  },
+  "keep_files": [
+    "userdata/addon_data/plugin.program.omega.wizard",
+    "userdata/sources.xml",
+    "userdata/favourites.xml"
+  ],
+  "wipe_on_install": true,
+  "wipe_thumbnails_on_install": true,
+  "skip_pycache_on_extract": true,
+  "messages": [
+    {
+      "id": "welcome_2026_12",
+      "title": "הודעת מערכת - Omega Wizard",
+      "body": "גרסה 1.3.7 פעילה: כוללת תיקון קריאת manifest מרוחק, תיקון הגדרת אינטרוול, ניקוי מלא לפני התקנה חדשה ותמיכה מלאה בנתיבים ארוכים ב-Windows.",
+      "type": "dialog",
+      "enabled": true
+    }
+  ]
 }
