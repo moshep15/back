@@ -1,195 +1,52 @@
 {
-  "schema_version": "1.20",
-  "wizard_id": "omega_wizard",
-  "channel": "stable",
-  "system_version": "2026.12.22.16",
-  "updated_at": "2026-12-22T04:42:00+02:00",
-  "first_install_menu": {
-    "enabled": true,
-    "once_per_install": true,
-    "immediate_on_start": true,
-    "defer_during_playback": true,
-    "open_on_wizard_open": true
-  },
-  "home_labels": {
-    "enabled": true,
-    "version_prefix": "גרסה: ",
-    "date_prefix": "עודכן בתאריך: ",
-    "success_text": "עדכון תקין",
-    "extract_success_text": "החילוץ בוצע בהצלחה",
-    "extract_fail_text": "כשל בחילוץ - שוחזר מצב קודם",
-    "date_format": "%d/%m/%Y %H:%M",
-    "keep_success_until_next_run": true
-  },
-  "right_overlay": {
-    "enabled": true,
-    "side": "right",
-    "show_extract_progress": true,
-    "auto_hide_seconds": 8
-  },
-  "auto_update": {
-    "enabled": true,
-    "check_interval_seconds": 300,
-    "initial_delay_seconds": 15,
-    "silent_mode": true,
-    "show_extraction_progress": false,
-    "show_after_update": true,
-    "after_update_message": "העדכון הושלם בהצלחה.",
-    "apply_while_open": true,
-    "install_during_playback": true,
-    "suppress_ui_during_playback": true,
-    "defer_refresh_until_stop": true,
-    "post_stop_refresh_delay_seconds": 10,
-    "retry_on_failure_seconds": 60,
-    "max_retries": 3,
-    "retry_backoff_seconds": 2,
-    "stall_timeout_seconds": 25,
-    "fallback_to_local_cache": true
-  },
-  "messages": {
-    "enabled": true,
-    "defer_during_playback": true,
-    "items": [
-      {
-        "id": "welcome_2026_12",
-        "enabled": false,
-        "title": "הודעת מערכת - Omega Wizard",
-        "text": "ברוכים הבאים! מערכת ההודעות המרוחקת פעילה.",
-        "type": "dialog",
-        "once": true,
-        "show_if_changed": true,
-        "target_kodi": "all",
-        "expires_at": ""
-      }
-    ]
-  },
-  "post_update_message": {
-    "show_after_update": true,
-    "text": "העדכון הושלם בהצלחה.",
-    "once_per_version": false
-  },
-  "defaults": {
-    "keep_files": [
-      "userdata/sources.xml",
-      "userdata/favourites.xml"
-    ],
-    "install_only_preserve_userdata": true,
-    "install_only_userdata_no_overwrite": [],
-    "install_keep_userdata_addons": [],
-    "keep_userdata_addons": [],
-    "allow_reinstall_existing": true,
-    "clean_targets": [
-      "cache",
-      "packages",
-      "skin_cache",
-      "thumbnails_unused"
-    ],
-    "skin_cache_folder_names": [
-      "cache"
-    ],
-    "clean_after_update": true,
-    "verify_extraction": true,
-    "verify_addon_xml_id": true,
-    "overwrite_existing": true,
-    "min_free_space_mb": 500
-  },
+  "manifest_version": "2026.12.22.18",
+  "keep_files": [
+    "userdata/sources.xml",
+    "userdata/favourites.xml"
+  ],
+  "skip_pycache_on_extract": true,
+  "wipe_thumbnails_on_install": true,
   "builds": [
     {
       "id": "main_build",
       "name": "בילד ראשי",
-      "version": "2026.12.22.16",
-      "revision_hash": "AUTO_OR_SHA_FOR_ANY_CHANGE",
-      "requires_restart": false,
-      "install_only_userdata_no_overwrite": [],
-      "install_keep_userdata_addons": [],
+      "version": "2026.12.22.18",
       "targets": {
         "21": {
           "kodi_min": "21.0",
           "kodi_max": "21.99",
           "zip_url": "https://www.dropbox.com/scl/fi/ux0gw75ewvyzhnu5g7p1x/Kodi21New.zip?rlkey=dkt3wnf7t7h5yp4h8ayxayrui&st=l4oqz35x&dl=1",
-          "mirrors": [],
-          "sha256": "REPLACE_WITH_SHA256_OMEGA_21",
-          "size_bytes": 0
-        },
-        "22": {
-          "kodi_min": "22.0",
-          "kodi_max": "22.99",
-          "zip_url": "https://drive.google.com/file/d/1544jnamxZuLxL68R3NrXtyxjgJ-Ax_2v/view?usp=sharing",
-          "mirrors": [],
-          "sha256": "REPLACE_WITH_SHA256_OMEGA_22",
-          "size_bytes": 0
+          "mirrors": []
         }
       },
       "skin": {
-        "skin_id": "skin.example.omega",
+        "skin_id": "skin.fentastic",
         "version": "1.0.0",
-        "priority": 2,
-        "package_mode": "auto",
-        "switch_to_skin": true,
-        "wipe_old_skin_memory": true,
-        "wipe_old_skin_userdata": true,
-        "replace_all_addon_data": true,
-        "clear_addon_data_before_extract": true,
-        "refresh_memory_on_apply": true,
-        "reload_skin": true,
-        "requires_restart": false,
-        "extract_to": "addons/skin.example.omega",
-        "addon_data_to": "userdata/addon_data/skin.example.omega",
-        "cache_folders": [
-          "addons/skin.example.omega/cache",
-          "userdata/addon_data/skin.example.omega/cache"
-        ],
-        "required_files": [
-          "addon.xml"
-        ],
-        "keep_in_addon_data": [],
-        "targets": {
-          "21": {
-            "zip_url": "https://example.com/skins/skin.example.omega-k21.zip",
-            "mirrors": [],
-            "sha256": "REPLACE_WITH_SHA256_SKIN_K21",
-            "addon_data_zip_url": "",
-            "addon_data_sha256": ""
-          },
-          "22": {
-            "zip_url": "https://example.com/skins/skin.example.omega-k22.zip",
-            "mirrors": [],
-            "sha256": "REPLACE_WITH_SHA256_SKIN_K22",
-            "addon_data_zip_url": "",
-            "addon_data_sha256": ""
-          }
-        }
+        "switch_to_skin": true
       },
       "addons": [
         {
-          "addon_id": "plugin.video.example",
+          "addon_id": "plugin.video.example1",
           "version": "1.0.0",
-          "priority": 1,
-          "requires_restart": false,
-          "extract_to": "addons/plugin.video.example",
-          "addon_data_to": "userdata/addon_data/plugin.video.example",
-          "required_files": [
-            "addon.xml"
-          ],
-          "keep_in_addon_data": [],
           "targets": {
             "21": {
-              "zip_url": "https://example.com/addons/plugin.video.example-k21.zip",
-              "mirrors": [],
-              "sha256": "REPLACE_WITH_SHA256_ADDON_K21",
-              "addon_data_zip_url": "",
-              "addon_data_sha256": ""
-            },
-            "22": {
-              "zip_url": "https://example.com/addons/plugin.video.example-k22.zip",
-              "mirrors": [],
-              "sha256": "REPLACE_WITH_SHA256_ADDON_K22",
-              "addon_data_zip_url": "",
-              "addon_data_sha256": ""
+              "zip_url": "https://www.dropbox.com/scl/fi/EXAMPLE1/plugin.video.example1.zip?rlkey=EXAMPLE&dl=1",
+              "mirrors": []
+            }
+          }
+        },
+        {
+          "addon_id": "script.example2",
+          "version": "2.3.0",
+          "targets": {
+            "21": {
+              "zip_url": "https://www.dropbox.com/scl/fi/EXAMPLE2/script.example2.zip?rlkey=EXAMPLE&dl=1",
+              "mirrors": []
             }
           }
         }
       ]
     }
-  ]
+  ],
+  "messages": []
 }
